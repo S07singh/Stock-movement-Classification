@@ -1,0 +1,12 @@
+yfinance
+ipykernel
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+optuna
+joblib
+streamlit
+plotly
